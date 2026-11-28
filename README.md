@@ -1,20 +1,13 @@
 # Digital Forensics & Incident Response
 
-My practical learning journey in investigating digital evidence and responding to security incidents.
-
-## What I'm learning
-- Digital evidence and preservation
-- File and log analysis
-- Incident response fundamentals
+Learning to investigate incidents that threaten human privacy, identity and information security.
 
 ## Start here
-- [Beginner learning notes](notes/README.md)
-- [First case: investigating fictional login records](case-studies/001-authentication/README.md)
+- [Beginner notes](notes/README.md)
+- [First case: fictional authentication records](case-studies/001-authentication/README.md)
+- [Challenge investigation projects](case-studies/README.md)
 - [Investigation report template](reports/TEMPLATE.md)
 
-## Progress
-- [ ] Understand evidence and hashing
-- [ ] Learn to read basic system logs
-- [ ] Complete my first investigation report
+[100-day challenge](https://github.com/KellyAyomide/KellyAyomide/blob/master/CHALLENGE.md)
 
-I use fictional evidence or authorized lab data and distinguish observations from conclusions.
+Use synthetic or authorized evidence, preserve originals and record hashes. Separate evidence, inference and uncertainty. Never publish private evidence.
