@@ -1,12 +1,20 @@
-# Digital Forensics & Incident Response Laboratory
+# Digital Forensics & Incident Response
 
-A practical portfolio for evidence preservation, forensic analysis and incident response in authorized environments.
+My practical learning journey in investigating digital evidence and responding to security incidents.
 
-## Learning tracks
-Disk and file-system forensics; memory analysis; Windows and Linux logs; network evidence; incident containment and recovery; forensic reporting.
+## What I'm learning
+- Digital evidence and preservation
+- File and log analysis
+- Incident response fundamentals
 
-## First case
-[Synthetic authentication investigation](case-studies/001-authentication/README.md).
+## Start here
+- [Beginner learning notes](notes/README.md)
+- [First case: investigating fictional login records](case-studies/001-authentication/README.md)
+- [Investigation report template](reports/TEMPLATE.md)
 
-## Evidence standards
-Preserve originals, hash acquisitions, record UTC timestamps and chain of custody, analyze copies and separate facts from hypotheses. Never publish real personal data, secrets or unauthorized evidence.
+## Progress
+- [ ] Understand evidence and hashing
+- [ ] Learn to read basic system logs
+- [ ] Complete my first investigation report
+
+I use fictional evidence or authorized lab data and distinguish observations from conclusions.
